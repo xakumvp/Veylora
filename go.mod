@@ -6,8 +6,8 @@ require (
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/google/uuid v1.6.0
 	github.com/robfig/cron/v3 v3.0.1
-	github.com/wailsapp/wails/v2 v2.17.1
-	modernc.org/sqlite v1.62.0
+	github.com/wailsapp/wails/v2 v2.17.2
+	modernc.org/sqlite v1.64.0
 )
 
 require (
